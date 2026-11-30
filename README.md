@@ -21,7 +21,7 @@
 
 ## 🚀 Projects
 
-| Project | What it does |
+| Project | What it ds |
 | :-- | :-- |
 | 🎣 **[Phishing Detection](https://github.com/rishabhh077/phishing-website-detection)** | ML flags phishing URLs at ~91% accuracy |
 | 🔑 **[Password Vault](https://github.com/rishabhh077/password_manager)** | AES-256-GCM encryption in the browser |
