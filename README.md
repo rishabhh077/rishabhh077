@@ -23,6 +23,7 @@
 
 | Project | What it does |
 | :-- | :-- |
+| 📚 **[Resume Question Generator](https://resumeqna.vercel.app)** | Virtual Interview For Preparation|
 | 🎣 **[Phishing Detection](https://github.com/rishabhh077/phishing-website-detection)** | ML flags phishing URLs at ~91% accuracy |
 | 🔑 **[Password Vault](https://github.com/rishabhh077/password_manager)** | AES-256-GCM encryption in the browser |
 | 🔐 **[Breach Checker](https://github.com/rishabhh077/password_strength_analyzer_breach)** | Password strength score + breach lookup |
